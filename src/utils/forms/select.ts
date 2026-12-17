@@ -1,4 +1,7 @@
-import NiceSelect from 'nice-select2'
+import NiceSelectImport from 'nice-select2'
+
+const NiceSelect = (NiceSelectImport as unknown as { default?: new (...args: any[]) => any }).default
+  ?? (NiceSelectImport as unknown as new (...args: any[]) => any)
 
 const selectInstances = new Map<HTMLElement, any>()
 
